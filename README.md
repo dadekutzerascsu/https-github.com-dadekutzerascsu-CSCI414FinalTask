@@ -24,6 +24,23 @@ The experiment notes in [experiments/latency-test.md](experiments/latency-test.m
 [experiments/failover-test.md](experiments/failover-test.md) provide the
 repeatable test procedures for Modules E and F.
 
+The SDN/NFV extension is documented in [Module G](docs/module-g.md). It adds
+an SDN controller, a containerized HTTP firewall/reverse proxy, policy
+state, traffic blocking, and baseline/enabled/recovery experiments without
+replacing the existing application.
+
+For a complete evidence package, run:
+
+```sh
+bash experiments/sdn-nfv-evidence.sh
+bash experiments/sdn-nfv-measurements.sh evidence/sdn-nfv
+```
+
+The technical report template is
+[`docs/sdn-nfv-technical-report.md`](docs/sdn-nfv-technical-report.md).
+The timed presenter script for the SDN/NFV demonstration is
+[`docs/sdn-nfv-demo-script.md`](docs/sdn-nfv-demo-script.md).
+
 See the [installation guide](docs/installation-guide.md) to start the stack and
 exercise the API. MongoDB uses local-lab credentials and is not configured for
 production deployment.

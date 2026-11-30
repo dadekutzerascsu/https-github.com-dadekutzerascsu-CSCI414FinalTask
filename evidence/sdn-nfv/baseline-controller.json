@@ -1,0 +1,1 @@
+{"mode": "baseline", "forwarding_device": "docker-host", "nfv": {"mode": "pass"}, "rules": ["client:172.28.10.10 tcp/8000 -> docker-host:172.28.10.1 -> api:172.28.20.10"]}

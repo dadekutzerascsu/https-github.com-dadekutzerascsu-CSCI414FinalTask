@@ -1,0 +1,6 @@
+NAME                      IMAGE                                                                     COMMAND                  SERVICE          CREATED          STATUS                    PORTS
+docker-api-1              sha256:5f3e57699df3f8f60c6907e6657799b34ed763ce22acc8d5daa6f75dae41b00a   "/bin/sh /app/run-ap…"   api              11 minutes ago   Up 11 minutes (healthy)   127.0.0.1:8000->8000/tcp, 172.28.10.1:8000->8000/tcp
+docker-client-1           sha256:a7d3f051d76e8864e5575efd31a044e168bbe2a5beca126af9d05f492837ff0e   "sleep infinity"         client           11 minutes ago   Up 11 minutes             
+docker-mongodb-1          mongo:7.0                                                                 "docker-entrypoint.s…"   mongodb          11 minutes ago   Up 11 minutes (healthy)   27017/tcp
+docker-nfv-1              sha256:164ce58ea4ce8edae288d3a49c1f1206088da1019efcf7a6aa60f61a4351b673   "python nfv_proxy.py"    nfv              4 minutes ago    Up 3 minutes (healthy)    
+docker-sdn-controller-1   sha256:91ffae1224c423f2f6bb4b814b0bbb0ee17ab02807bfd0268bff014132283125   "python sdn_controll…"   sdn-controller   4 minutes ago    Up 3 minutes (healthy)    

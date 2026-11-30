@@ -1,0 +1,1 @@
+{"mode": "enabled", "forwarding_device": "nfv-python-forwarder", "nfv": {"mode": "pass"}, "rules": ["client:172.28.10.10 tcp/8000 -> nfv:172.28.10.30 -> api:172.28.20.10", "nfv: pass"]}

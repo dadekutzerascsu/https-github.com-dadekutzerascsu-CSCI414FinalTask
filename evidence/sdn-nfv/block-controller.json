@@ -1,0 +1,1 @@
+{"mode": "block", "forwarding_device": "nfv-python-forwarder", "nfv": {"mode": "block"}, "rules": ["client:172.28.10.10 tcp/8000 -> nfv:172.28.10.30 -> denied"]}
